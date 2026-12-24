@@ -1,0 +1,4 @@
+Configuration observations: 11 | P1/P2/P3: 3/4/4
+T01 PASS | expected: 11 | observed: 11
+T02 PASS | expected: rejected: missing value | observed: rejected: missing value
+T03 PASS | expected: rejected: invalid severity | observed: rejected: invalid severity
