@@ -1,0 +1,12 @@
+priority,event_id,asset,service,severity,decision,recommendation
+P1,EVENT-0008,LAB-03,Installation,high,review,Hold the change until a reviewer approves or rejects it
+P1,EVENT-0012,LAB-03,Repair,high,review,Hold the change until a reviewer approves or rejects it
+P1,EVENT-0022,LAB-02,Installation,high,allow,Confirm the change was authorized and record who approved it
+P2,EVENT-0003,LAB-01,Consultation,high,deny,Check the change was blocked and find out why it was attempted
+P2,EVENT-0007,LAB-03,Repair,medium,allow,Confirm the change was authorized and record who approved it
+P2,EVENT-0019,LAB-01,Consultation,medium,review,Hold the change until a reviewer approves or rejects it
+P2,EVENT-0023,LAB-01,Consultation,medium,review,Hold the change until a reviewer approves or rejects it
+P3,EVENT-0006,LAB-03,Installation,low,review,Hold the change until a reviewer approves or rejects it
+P3,EVENT-0010,LAB-02,Installation,low,allow,Confirm the change was authorized and record who approved it
+P3,EVENT-0015,LAB-02,Consultation,low,allow,Confirm the change was authorized and record who approved it
+P3,EVENT-0016,LAB-01,Installation,low,deny,Check the change was blocked and find out why it was attempted

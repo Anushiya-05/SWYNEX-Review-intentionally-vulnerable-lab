@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input: configuration observations,11,11,PASS,test-log.txt
+T02,Missing input (synthetic: blank asset),rejected: missing value,rejected: missing value,PASS,test-log.txt
+T03,Constraint violation (synthetic: severity=critical),rejected: invalid severity,rejected: invalid severity,PASS,test-log.txt
